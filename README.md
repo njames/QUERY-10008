@@ -1,7 +1,7 @@
 # Query Intro 
 
-The new QUERY method established in IETF RFC 10008 adds and idempotent process for 
-'getting' data with no limit on data passed in the URI. 
+The new QUERY method established in IETF RFC 10008 adds an idempotent process for 
+'getting' data with no limit on the size data passed in the URI.  (~8K with GET)
 
 Using POST to get around this has issues as the server will not allow it to be sent 
 again as it expects a POST to change data. 
